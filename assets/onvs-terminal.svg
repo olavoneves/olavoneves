@@ -59,15 +59,15 @@
 <text x="84.0" y="24.0" font-size="13" fill="#161E29">|</text>
 <text x="98.0" y="24.0" font-size="13" fill="#D8E1EC" font-weight="700" letter-spacing="1.2">OLAVO NEVES</text>
 <text x="204.4" y="24.0" font-size="10.5" fill="#8494A8" letter-spacing="0.8">SOFTWARE ENGINEER · MERCADO DE CAPITAIS</text>
-<text x="980.0" y="24.0" font-size="10.5" fill="#64748B" text-anchor="end">16/12/2026 18:29 BRT</text>
+<text x="980.0" y="24.0" font-size="10.5" fill="#64748B" text-anchor="end">16/12/2026 23:00 BRT</text>
 <rect x="737.2" y="11.0" width="102.8" height="18.0" fill="#64748B" rx="9" opacity="0.13"/>
 <circle cx="749.2" cy="20" r="3" fill="#8494A8" class="blink"/>
 <text x="758.2" y="23.5" font-size="9.5" fill="#8494A8" font-weight="700" letter-spacing="0.6">AFTER-MARKET</text>
 <text x="26.0" y="62.0" font-size="9.5" fill="#64748B" letter-spacing="1.4">ÍNDICE DE RITMO · BASE 100 = MÉDIA HISTÓRICA</text>
-<text x="26.0" y="95.0" font-size="32" fill="#F05A6A" font-weight="700">75,15</text>
+<text x="26.0" y="95.0" font-size="32" fill="#F05A6A" font-weight="700">72,74</text>
 <path d="M145.5 92.0 L150.9 81.8 L140.1 81.8 Z" fill="#F05A6A"/>
-<text x="157.5" y="91.0" font-size="15" fill="#F05A6A" font-weight="700">-30,19%</text>
-<text x="157.5" y="106.0" font-size="9.5" fill="#64748B">-32,50 pts em 4 semanas</text>
+<text x="157.5" y="91.0" font-size="15" fill="#F05A6A" font-weight="700">-32,43%</text>
+<text x="157.5" y="106.0" font-size="9.5" fill="#64748B">-34,91 pts em 4 semanas</text>
 <rect x="450.0" y="76.0" width="9.0" height="13.0" fill="#22D07E" rx="1"/>
 <text x="465.0" y="86.0" font-size="9" fill="#8494A8">SEMANA DE ALTA</text>
 <rect x="450.0" y="94.0" width="9.0" height="13.0" fill="#F05A6A" rx="1"/>
@@ -248,9 +248,9 @@
 <rect x="625.0" y="252.9" width="7.6" height="4.9" fill="#22D07E" rx="0.8"/>
 <rect x="625.0" y="353.9" width="7.6" height="4.1" fill="#22D07E" rx="0.8" opacity="0.42"/>
 <line x1="640.3" y1="248.7" x2="640.3" y2="252.9" stroke="#22D07E" stroke-width="1" opacity="0.85"/>
-<rect x="636.5" y="249.7" width="7.6" height="3.1" fill="#22D07E" rx="0.8"/>
+<rect x="636.5" y="252.2" width="7.6" height="1.6" fill="#22D07E" rx="0.8"/>
 <rect x="636.5" y="355.9" width="7.6" height="2.1" fill="#22D07E" rx="0.8" opacity="0.42"/>
-<polyline points="31.7,264.6 43.2,263.4 54.7,261.8 66.2,260.2 77.7,247.0 89.1,232.2 100.6,213.0 112.1,204.0 123.6,208.1 135.1,220.6 146.6,236.5 158.0,241.2 169.5,245.0 181.0,243.8 192.5,235.5 204.0,236.3 215.4,238.5 226.9,239.6 238.4,249.1 249.9,250.7 261.4,232.3 272.9,215.4 284.3,191.5 295.8,171.7 307.3,177.1 318.8,180.8 330.3,195.7 341.7,217.2 353.2,237.1 364.7,259.0 376.2,277.4 387.7,285.3 399.1,286.2 410.6,284.2 422.1,271.6 433.6,255.9 445.1,249.3 456.6,246.4 468.0,231.4 479.5,223.8 491.0,209.8 502.5,205.2 514.0,229.3 525.4,250.9 536.9,251.6 548.4,250.5 559.9,227.4 571.4,214.4 582.9,213.7 594.3,206.4 605.8,226.0 617.3,233.5 628.8,246.6 640.3,255.0" fill="none" stroke="#4FA8F5" stroke-width="1.6" stroke-linejoin="round" opacity="0.9" class="ma"/>
+<polyline points="31.7,264.6 43.2,263.4 54.7,261.8 66.2,260.2 77.7,247.0 89.1,232.2 100.6,213.0 112.1,204.0 123.6,208.1 135.1,220.6 146.6,236.5 158.0,241.2 169.5,245.0 181.0,243.8 192.5,235.5 204.0,236.3 215.4,238.5 226.9,239.6 238.4,249.1 249.9,250.7 261.4,232.3 272.9,215.4 284.3,191.5 295.8,171.7 307.3,177.1 318.8,180.8 330.3,195.7 341.7,217.2 353.2,237.1 364.7,259.0 376.2,277.4 387.7,285.3 399.1,286.2 410.6,284.2 422.1,271.6 433.6,255.9 445.1,249.3 456.6,246.4 468.0,231.4 479.5,223.8 491.0,209.8 502.5,205.2 514.0,229.3 525.4,250.9 536.9,251.6 548.4,250.5 559.9,227.4 571.4,214.4 582.9,213.7 594.3,206.4 605.8,226.0 617.3,233.5 628.8,246.6 640.3,255.6" fill="none" stroke="#4FA8F5" stroke-width="1.6" stroke-linejoin="round" opacity="0.9" class="ma"/>
 </g>
 <text x="31.7" y="372.0" font-size="8.5" fill="#64748B" text-anchor="middle" letter-spacing="0.5">DEZ</text>
 <text x="77.7" y="372.0" font-size="8.5" fill="#64748B" text-anchor="middle" letter-spacing="0.5">JAN</text>
@@ -266,9 +266,9 @@
 <text x="571.4" y="372.0" font-size="8.5" fill="#64748B" text-anchor="middle" letter-spacing="0.5">NOV</text>
 <text x="628.8" y="372.0" font-size="8.5" fill="#64748B" text-anchor="middle" letter-spacing="0.5">DEZ</text>
 <g class="fade-late">
-<line x1="26.0" y1="249.7" x2="648.0" y2="249.7" stroke="#22D07E" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
-<rect x="650.0" y="241.2" width="46.0" height="17.0" fill="#22D07E" rx="2.5"/>
-<text x="673.0" y="253.7" font-size="10" fill="#04070B" font-weight="700" text-anchor="middle">75,1</text>
+<line x1="26.0" y1="252.2" x2="648.0" y2="252.2" stroke="#22D07E" stroke-width="1" stroke-dasharray="4 4" opacity="0.55"/>
+<rect x="650.0" y="243.7" width="46.0" height="17.0" fill="#22D07E" rx="2.5"/>
+<text x="673.0" y="256.2" font-size="10" fill="#04070B" font-weight="700" text-anchor="middle">72,7</text>
 </g>
 <text x="26.0" y="314.0" font-size="8.5" fill="#64748B" letter-spacing="1">VOLUME SEMANAL</text>
 <rect x="26" y="124" width="90" height="234" fill="url(#sweep)" class="scan"/>
@@ -283,7 +283,7 @@
 <text x="242.0" y="414.0" font-size="13" fill="#F05A6A" font-weight="700">37,57</text>
 <line x1="340.0" y1="390.0" x2="340.0" y2="412.0" stroke="#161E29" stroke-width="1"/>
 <text x="350.0" y="399.0" font-size="8.5" fill="#64748B" letter-spacing="0.9">FECHAMENTO</text>
-<text x="350.0" y="414.0" font-size="13" fill="#D8E1EC" font-weight="700">75,15</text>
+<text x="350.0" y="414.0" font-size="13" fill="#D8E1EC" font-weight="700">72,74</text>
 <line x1="448.0" y1="390.0" x2="448.0" y2="412.0" stroke="#161E29" stroke-width="1"/>
 <text x="458.0" y="399.0" font-size="8.5" fill="#64748B" letter-spacing="0.9">VOLUME 12M</text>
 <text x="458.0" y="414.0" font-size="13" fill="#F2B705" font-weight="700">1.044</text>
@@ -337,7 +337,7 @@
 <text x="850.0" y="310.0" font-size="8" fill="#64748B" letter-spacing="0.6">DIAS EM PREGÃO</text>
 <text x="850.0" y="324.0" font-size="12.5" fill="#D8E1EC" font-weight="700">105</text>
 <text x="722.0" y="339.0" font-size="8" fill="#64748B" letter-spacing="0.6">SEQUÊNCIA ATUAL</text>
-<text x="722.0" y="353.0" font-size="12.5" fill="#D8E1EC" font-weight="700">2 d</text>
+<text x="722.0" y="353.0" font-size="12.5" fill="#D8E1EC" font-weight="700">0 d</text>
 <text x="850.0" y="339.0" font-size="8" fill="#64748B" letter-spacing="0.6">RECORDE</text>
 <text x="850.0" y="353.0" font-size="12.5" fill="#D8E1EC" font-weight="700">29 d</text>
 <text x="722.0" y="368.0" font-size="8" fill="#64748B" letter-spacing="0.6">REPOSITÓRIOS</text>
@@ -345,7 +345,7 @@
 <text x="850.0" y="368.0" font-size="8" fill="#64748B" letter-spacing="0.6">PICO DIÁRIO</text>
 <text x="850.0" y="382.0" font-size="12.5" fill="#F2B705" font-weight="700">63</text>
 <text x="722.0" y="397.0" font-size="8" fill="#64748B" letter-spacing="0.6">MOMENTUM 30D</text>
-<text x="722.0" y="411.0" font-size="12.5" fill="#F05A6A" font-weight="700">-80%</text>
+<text x="722.0" y="411.0" font-size="12.5" fill="#F05A6A" font-weight="700">-79%</text>
 <text x="850.0" y="397.0" font-size="8" fill="#64748B" letter-spacing="0.6">SEGUIDORES</text>
 <text x="850.0" y="411.0" font-size="12.5" fill="#D8E1EC" font-weight="700">18</text>
 <rect x="0.0" y="428.0" width="1000.0" height="42.0" fill="#0A0F16"/>
